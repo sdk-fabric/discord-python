@@ -58,7 +58,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: pypi
-      url: https://pypi.org/p/discord
+      url: https://pypi.org/p/sdkfabric-discord
     permissions:
       # IMPORTANT: this permission is mandatory for Trusted Publishing
       id-token: write
